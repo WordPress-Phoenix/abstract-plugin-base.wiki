@@ -17,7 +17,8 @@ if ( ! function_exists( 'add_filter' ) ) {
 // Create plugin instance on plugins_loaded action to maximize flexibility of wp hooks and filters system.
 include_once 'vendor/autoload.php';
 include_once 'app/class-my-plugin.php';
-Custom\My_Plugin\App::run( __FILE__ );```
+Custom\My_Plugin\App::run( __FILE__ );
+```
 
 2. The main file points to a class that extends the Abstract Plugin Base -- this is our main plugin file where we initialize other functionality. 
 
